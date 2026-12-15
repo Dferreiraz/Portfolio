@@ -1,16 +1,58 @@
-# React + Vite
+# Portfólio — Davi Ferreira
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site pessoal e vitrine de projetos de **Davi Ferreira**, desenvolvedor Full Stack.
+Disponível em [dferreiradev.netlify.app](https://dferreiradev.netlify.app/).
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19** + **Vite 8**
+- **Tailwind CSS v4** (`@tailwindcss/vite`)
+- **React Router 7** (`/` e `/projetos`)
+- **Lucide React** para ícones vetoriais
+- **ESLint 10** para lint
 
-## React Compiler
+## Estrutura
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+.
+├─ public/                  # assets estáticos (favicon, robots, sitemap, _redirects)
+├─ src/
+│  ├─ assets/images/        # screenshots dos projetos e ícones de contato
+│  ├─ components/
+│  │  ├─ Navbar/ Hero/ About/ Skills/ Projects/ Contact/ Footer/
+│  │  └─ UI/                # Button, IconButton, Reveal, SectionHeader
+│  ├─ data/                 # site.js, projects.js, skills.js, contacts.js, navLinks.js
+│  ├─ hooks/                # useReveal, useNavbarScroll
+│  ├─ pages/                # Home, ProjectsPage
+│  ├─ utils/                # scrollToSection
+│  ├─ App.jsx               # rotas + skip link
+│  ├─ main.jsx
+│  └─ index.css             # tema Tailwind, tokens e regras base (único CSS do projeto)
+├─ index.html               # SEO, Open Graph, JSON-LD
+└─ vite.config.js
+```
 
-## Expanding the ESLint configuration
+Todo o estilo é feito com classes utilitárias do Tailwind diretamente no JSX.
+O tema (cores, fontes e animações) fica no bloco `@theme` de `src/index.css`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Comandos
+
+```bash
+npm install      # instala dependências
+npm run dev      # servidor de desenvolvimento
+npm run lint     # ESLint
+npm run build    # build de produção em dist/
+npm run preview  # pré-visualiza o build
+```
+
+## Deploy (Netlify)
+
+- Build command: `npm run build`
+- Publish directory: `dist`
+- `public/_redirects` contém `/* /index.html 200` para o fallback de SPA
+  (rotas como `/projetos` funcionam em acesso direto).
+
+## Pendências de conteúdo
+
+- `public/curriculo.pdf` — adicionar o PDF para o link “Currículo” do rodapé.
+- Imagem Open Graph (`og-image.png`) para preview em redes sociais.

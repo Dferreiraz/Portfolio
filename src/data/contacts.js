@@ -1,11 +1,14 @@
 import whatsappIcon from '../assets/images/whatsapp-icon.svg';
 import instagramIcon from '../assets/images/instagram-icon.svg';
-import locationIcon from '../assets/images/location-icon.svg'
+import locationIcon from '../assets/images/location-icon.svg';
 import emailIcon from '../assets/images/email-icon.svg';
+import { site } from './site';
 
+// Cards de contato da seção "Vamos Conversar?".
+// Os dados vêm de site.js; aqui só associamos os ícones.
 export const contacts = [
-  { label: 'WhatsApp', info: '(11) 91051-9200', icon: whatsappIcon, url: 'https://wa.me/5511910519200' },
-  { label: 'Instagram', info: 'dferreira.dev', icon: instagramIcon, url: 'https://instagram.com/dferreira.dev' },
-  { label: 'Localização', info: 'Suzano - SP, Brasil', icon: locationIcon, url: '#' },
-  { label: 'E-mail', info: 'davi2580vege@gmail.com', icon: emailIcon, url: 'mailto:davi2580vege@gmail.com' },
+  { ...site.contact.whatsapp, icon: whatsappIcon },
+  { ...site.contact.email, icon: emailIcon },
+  { ...site.contact.location, icon: locationIcon },
+  { ...site.contact.instagram, icon: instagramIcon },
 ];

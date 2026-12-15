@@ -1,35 +1,29 @@
 import Reveal from '../UI/Reveal/Reveal';
 import SectionHeader from '../UI/SectionHeader/SectionHeader';
 import { SkillsProgress, SkillsCards } from '../Skills/Skills';
-import './About.css';
+import { site } from '../../data/site';
 
 function About() {
   return (
-    <section id="about" className="about">
-      <div className="container">
+    <section id="about" className="px-6 py-24">
+      <div className="mx-auto max-w-6xl">
         <SectionHeader title="Sobre Mim" />
 
         {/* Linha 1: Texto (esquerda) + Barras (direita) */}
-        <div className="about-top">
-          <Reveal delay={1} className="about-text">
-            <p>
-              Sou um desenvolvedor front-end apaixonado, focado em criar experiências digitais excepcionais.
-              Com uma base sólida em tecnologias web modernas, transformo ideias em realidade através de
-              código limpo e eficiente.
-            </p>
-            <p>
-              Cada projeto é uma oportunidade de aprender e crescer, e estou comprometido em entregar
-              soluções que não apenas atendam, mas superem as expectativas.
-            </p>
+        <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-16">
+          <Reveal delay={1} className="space-y-5 text-[17px] leading-[1.8] text-secondary">
+            {site.bio.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
           </Reveal>
 
-          <Reveal delay={2} className="about-progress">
+          <Reveal delay={2}>
             <SkillsProgress />
           </Reveal>
         </div>
 
         {/* Linha 2: 4 Cards ocupando toda a largura */}
-        <Reveal delay={3} className="about-cards-section">
+        <Reveal delay={3} className="mt-16">
           <SkillsCards />
         </Reveal>
       </div>
