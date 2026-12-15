@@ -1,58 +1,128 @@
-# Portfólio — Davi Ferreira
+# Davi Ferreira | Portfólio
 
-Site pessoal e vitrine de projetos de **Davi Ferreira**, desenvolvedor Full Stack.
-Disponível em [dferreiradev.netlify.app](https://dferreiradev.netlify.app/).
+<p align="center">
+  **Portfólio pessoal e vitrine de projetos**
+  <br />
+  Desenvolvedor Full Stack
+  <br /><br />
+  <a href="https://dferreiradev.netlify.app/">Acessar portfólio</a>
+</p>
 
-## Stack
+---
 
-- **React 19** + **Vite 8**
-- **Tailwind CSS v4** (`@tailwindcss/vite`)
-- **React Router 7** (`/` e `/projetos`)
-- **Lucide React** para ícones vetoriais
-- **ESLint 10** para lint
+## Sobre o projeto
 
-## Estrutura
+Este repositório contém o código-fonte do meu portfólio profissional, desenvolvido para apresentar minha trajetória na programação, minhas habilidades técnicas e os projetos que venho construindo ao longo da minha jornada como desenvolvedor.
 
-```
+O projeto foi pensado para oferecer uma experiência de navegação intuitiva, responsiva e acessível, mantendo uma identidade visual moderna e consistente.
+
+## Tecnologias
+
+| Tecnologia | Aplicação |
+|---|---|
+| React 19 | Construção da interface |
+| Vite 8 | Ambiente de desenvolvimento e build |
+| Tailwind CSS v4 | Estilização e design system |
+| React Router 7 | Navegação e gerenciamento de rotas |
+| Lucide React | Ícones vetoriais |
+| ESLint 10 | Padronização e qualidade do código |
+
+## Funcionalidades
+
+- Apresentação pessoal e profissional.
+- Seção sobre minha trajetória na programação.
+- Exibição de habilidades e tecnologias.
+- Galeria de projetos com página dedicada.
+- Links para contato e redes profissionais.
+- Navegação responsiva.
+- Animações e efeitos de interação.
+- Otimizações de SEO e compartilhamento social.
+- Recursos de acessibilidade.
+
+## Estrutura do projeto
+
+```text
 .
-├─ public/                  # assets estáticos (favicon, robots, sitemap, _redirects)
-├─ src/
-│  ├─ assets/images/        # screenshots dos projetos e ícones de contato
-│  ├─ components/
-│  │  ├─ Navbar/ Hero/ About/ Skills/ Projects/ Contact/ Footer/
-│  │  └─ UI/                # Button, IconButton, Reveal, SectionHeader
-│  ├─ data/                 # site.js, projects.js, skills.js, contacts.js, navLinks.js
-│  ├─ hooks/                # useReveal, useNavbarScroll
-│  ├─ pages/                # Home, ProjectsPage
-│  ├─ utils/                # scrollToSection
-│  ├─ App.jsx               # rotas + skip link
-│  ├─ main.jsx
-│  └─ index.css             # tema Tailwind, tokens e regras base (único CSS do projeto)
-├─ index.html               # SEO, Open Graph, JSON-LD
-└─ vite.config.js
+├── public/
+│   ├── favicon/
+│   ├── robots.txt
+│   ├── sitemap.xml
+│   └── _redirects
+│
+├── src/
+│   ├── assets/
+│   │   └── images/
+│   │
+│   ├── components/
+│   │   ├── Navbar/
+│   │   ├── Hero/
+│   │   ├── About/
+│   │   ├── Skills/
+│   │   ├── Projects/
+│   │   ├── Contact/
+│   │   ├── Footer/
+│   │   └── UI/
+│   │
+│   ├── data/
+│   ├── hooks/
+│   ├── pages/
+│   ├── utils/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── vite.config.js
+└── package.json
 ```
 
-Todo o estilo é feito com classes utilitárias do Tailwind diretamente no JSX.
-O tema (cores, fontes e animações) fica no bloco `@theme` de `src/index.css`.
+### Organização
 
-## Comandos
+O projeto utiliza uma arquitetura baseada em componentes, separando responsabilidades e facilitando a manutenção e evolução da aplicação.
 
-```bash
-npm install      # instala dependências
-npm run dev      # servidor de desenvolvimento
-npm run lint     # ESLint
-npm run build    # build de produção em dist/
-npm run preview  # pré-visualiza o build
-```
+- **components:** componentes visuais e seções reutilizáveis.
+- **data:** centralização dos dados do portfólio.
+- **hooks:** hooks personalizados para comportamentos da interface.
+- **pages:** páginas e estruturas de navegação.
+- **utils:** funções auxiliares.
+- **assets:** recursos visuais utilizados na aplicação.
 
-## Deploy (Netlify)
+A estilização é realizada com Tailwind CSS diretamente nos componentes JSX. Os tokens de design, cores, tipografia e animações estão centralizados em `src/index.css`, utilizando `@theme`.
 
-- Build command: `npm run build`
-- Publish directory: `dist`
-- `public/_redirects` contém `/* /index.html 200` para o fallback de SPA
-  (rotas como `/projetos` funcionam em acesso direto).
+## Deploy
 
-## Pendências de conteúdo
+O projeto está hospedado na **Netlify**.
 
-- `public/curriculo.pdf` — adicionar o PDF para o link “Currículo” do rodapé.
-- Imagem Open Graph (`og-image.png`) para preview em redes sociais.
+**Acesse:** [dferreiradev.netlify.app](https://dferreiradev.netlify.app/)
+
+| Configuração | Valor |
+|---|---|
+| Plataforma | Netlify |
+| Build command | `npm run build` |
+| Publish directory | `dist` |
+
+O arquivo `public/_redirects` configura o fallback de Single Page Application (SPA), permitindo o acesso direto às rotas da aplicação.
+
+## Melhorias futuras
+
+- [ ] Criar imagem Open Graph personalizada.
+- [ ] Continuar adicionando projetos ao portfólio.
+- [ ] Evoluir a apresentação dos projetos e suas informações.
+
+---
+
+## Autor
+
+**Davi Ferreira**
+
+Desenvolvedor Full Stack, interessado em desenvolvimento de software, tecnologias web e criação de soluções digitais.
+
+- **Portfólio:** [dferreiradev.netlify.app](https://dferreiradev.netlify.app/)
+- **GitHub:** [@Dferreiraz](https://github.com/Dferreiraz)
+- **LinkedIn:** [Davi Ferreira](https://www.linkedin.com/)
+
+---
+
+<p align="center">
+  Desenvolvido por <strong>Davi Ferreira</strong>.
+</p>
