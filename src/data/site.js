@@ -15,9 +15,9 @@ export const site = {
   location: 'São Paulo - SP, Brasil',
   links: {
     github: 'https://github.com/Dferreiraz',
+    linkedin: 'https://linkedin.com/in/davirobertoferreira',
     studio: 'https://github.com/On11zeStudios',
-    // Coloque o PDF em public/curriculo.pdf para o link funcionar.
-    resume: '/curriculo.pdf',
+    resume: '/curriculo',
   },
   contact: {
     whatsapp: {
