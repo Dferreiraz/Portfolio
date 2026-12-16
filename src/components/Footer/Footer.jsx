@@ -1,4 +1,5 @@
-import { GitBranch, Building2, FileText } from 'lucide-react';
+import { GitBranch, Building2, FileText, Briefcase } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { site } from '../../data/site';
 
 function Footer() {
@@ -19,6 +20,14 @@ function Footer() {
             <GitBranch size={16} aria-hidden="true" /> GitHub
           </a>
           <a
+            href={site.links.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm text-secondary no-underline transition-colors hover:text-primary-hover"
+          >
+            <Briefcase size={16} aria-hidden="true" /> LinkedIn
+          </a>
+          <a
             href={site.links.studio}
             target="_blank"
             rel="noopener noreferrer"
@@ -26,14 +35,12 @@ function Footer() {
           >
             <Building2 size={16} aria-hidden="true" /> On11zeStudios
           </a>
-          <a
-            href={site.links.resume}
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to={site.links.resume}
             className="inline-flex items-center gap-1.5 text-sm text-secondary no-underline transition-colors hover:text-primary-hover"
           >
             <FileText size={16} aria-hidden="true" /> Currículo
-          </a>
+          </Link>
         </div>
       </div>
     </footer>

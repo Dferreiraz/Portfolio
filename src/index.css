@@ -59,6 +59,13 @@
   }
 }
 
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;

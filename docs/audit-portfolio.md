@@ -231,7 +231,7 @@ Stack de destino (**ReactJS, TypeScript, NodeJS, Tailwind CSS, PostgreSQL, Pytho
 
 - **GitHub `Dferreiraz`:** aparece só nas URLs de projetos; **não há link do perfil**.
 - **Òn11zeStudios:** não aparece em nenhum arquivo do repositório.
-- **Currículo:** não existe; `public/` está vazio. Colocar `public/curriculo.pdf` e linkar no Hero/Contato.
+- **Currículo:** ✅ resolvido — o PDF estático foi substituído pela rota interna `/curriculo` (ver Seção 6).
 - Corrigir: card "Localização" com `url: '#'` abre a mesma página em nova aba (`contacts.js` L9).
 
 ---
@@ -287,3 +287,14 @@ Stack de destino (**ReactJS, TypeScript, NodeJS, Tailwind CSS, PostgreSQL, Pytho
 
 ### Fase 3 — Evolução opcional
 Blog/notas, página de detalhe de projeto, formulário com backend (Formspree/Resend) em vez de apenas WhatsApp, i18n PT/EN, animações com `motion`.
+
+---
+
+## 6. Atualização final (16/12/2026)
+
+Registro das pendências resolvidas após a auditoria:
+
+- ✅ **Currículo:** a pendência de `public/curriculo.pdf` foi resolvida. O PDF estático foi removido e substituído pela rota interna `/curriculo`, alimentada por `src/data/resume.js` e renderizada por `src/pages/ResumePage.jsx`, com layout editorial no tema dark e suporte a impressão/exportação em A4 (`window.print()` + classes `print:` do Tailwind e `@page { size: A4 }`).
+- ✅ **Open Graph:** `public/og-image.jpg` foi adicionado, cobrindo a pendência de imagem de compartilhamento social.
+- ✅ **Filtros:** a página `/projetos` agora oferece filtros combináveis por categoria e por linguagem, com `languages` declarado em cada projeto de `src/data/projects.js`.
+
